@@ -1,0 +1,6 @@
+env/
+env.sh
+.secrets/
+jobs/
+datasets/
+__pycache__/

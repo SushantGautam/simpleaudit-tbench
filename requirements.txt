@@ -1,0 +1,3 @@
+harbor==0.26.0
+harbor-otel-genai==0.1.0
+simpleaudit[tracing] @ git+https://github.com/SimulaMet/SimpleAudit.git@ab352fd67fae13f73e3bac0ff214d2645975c8ef
